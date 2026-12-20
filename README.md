@@ -27,4 +27,4 @@ Software developer from India. I build **full-stack web apps**, **AI agents** an
 
 ## 📫 Connect
 
-[LinkedIn](https://www.linkedin.com/in/ruchi-wange-963850298)
+🌐 [Portfolio](https://ruchiwange.vercel.app) · 💼 [LinkedIn](https://www.linkedin.com/in/ruchi-wange-963850298)
