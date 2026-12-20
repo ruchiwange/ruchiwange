@@ -2,7 +2,7 @@
 
 Software developer from India. I build **full-stack web apps**, **AI agents** and **data pipelines**, and I like projects that solve a real problem for ordinary people.
 
-- 🔨 **Building now:** Asli Byaaj, an AI agent that shows the real cost of a loan before you sign it (Future AGI Hacks)
+- 🔨 **Building now:** TrueAPR, an AI agent that shows the real cost of a loan before you sign it (Future AGI Hacks)
 - 🌱 **Learning:** open source contribution
 - 🗣️ **Languages I build for:** English, Hindi, Marathi
 
