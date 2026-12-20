@@ -13,7 +13,7 @@ Software developer from India. I build **full-stack web apps**, **AI agents** an
 | [**Thamba**](https://github.com/ruchiwange/thamba-fraud-guard) | Android app that stops phone fraud at the moment it is about to succeed: warns before you read out an OTP, open a fake link or pay a caller. Marathi, Hindi, English | Kotlin, Python, 25 unit tests |
 | [**COVID-19 AI Risk Monitoring**](https://github.com/ruchiwange/covid19-ai-risk-monitoring-databricks) | End-to-end Lakehouse pipeline (Bronze, Silver, Gold) with an ML model that predicts Low, Medium or High risk, automated jobs and a dashboard | PySpark, Databricks, Delta Lake, SQL |
 | [**Business Insights 360**](https://github.com/ruchiwange/Business-Insights-360) | Power BI dashboard on 1M+ rows covering finance, sales, marketing and supply chain | Power BI, DAX, Power Query, SQL |
-| [**Consumer Goods Ad-hoc Insights**](https://github.com/ruchiwange/Consumer-Goods-Ad-hoc-insights) | Answered 10 business requests with CTEs, window functions and subqueries | MySQL, Power BI |
+| [**sales-finance-analytics-excel**](https://github.com/ruchiwange/Consumer-Goods-Ad-hoc-insights) | Answered 10 business requests with CTEs, window functions and subqueries | MySQL, Power BI |
 | [**Hotel Booking EDA**](https://github.com/ruchiwange/AtliQ_Data-Analysis-EDA-) | Cleaned 134K+ bookings from 5 datasets to find revenue, occupancy and platform trends | Python, Pandas, Matplotlib |
 
 ## 🛠️ Skills
