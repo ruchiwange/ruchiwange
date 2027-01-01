@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-label="Ruchi Wange, Software Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.6" stop-color="#151c2c"/>
+      <stop offset="1" stop-color="#1e1a1f"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff7a45"/>
+      <stop offset="1" stop-color="#ffb088"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#ffffff" stroke-opacity="0.035"/>
+    </pattern>
+  </defs>
+  <rect width="1000" height="220" rx="14" fill="url(#bg)"/>
+  <rect width="1000" height="220" rx="14" fill="url(#grid)"/>
+  <circle cx="905" cy="40" r="120" fill="#ff7a45" fill-opacity="0.07"/>
+  <circle cx="960" cy="190" r="70" fill="#ff7a45" fill-opacity="0.06"/>
+  <g font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif">
+    <text x="56" y="70" fill="#8b949e" font-size="15" letter-spacing="3" font-weight="600">HI, I'M</text>
+    <text x="52" y="128" fill="#ffffff" font-size="60" font-weight="800" letter-spacing="-1">Ruchi Wange</text>
+    <rect x="56" y="146" width="64" height="4" rx="2" fill="url(#accent)"/>
+    <text x="56" y="184" fill="#ff9a6b" font-size="20" font-weight="600">Software Developer  ·  AI Agents  ·  Full-Stack  ·  Data Engineering</text>
+  </g>
+</svg>
